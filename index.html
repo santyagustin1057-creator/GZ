@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GZ — Desarrollo Web, Scripts, Branding y Soluciones Digitales Premium. Creamos experiencias digitales de alto impacto.">
+  <meta name="keywords" content="desarrollo web, branding, diseño ui ux, scripts fivem, discord bots, tiendas online, landing pages, automatizaciones">
+  <meta name="author" content="GZ">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GZ — Creamos experiencias digitales">
+  <meta property="og:description" content="Desarrollo Web, Scripts, Branding y Soluciones Personalizadas. Transformamos ideas en productos digitales de élite.">
+  <meta property="og:url" content="https://gz.dev">
+  <meta property="og:site_name" content="GZ">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GZ — Creamos experiencias digitales">
+  <meta name="twitter:description" content="Desarrollo Web, Scripts, Branding y Soluciones Personalizadas. Transformamos ideas en productos digitales de élite.">
+  <link rel="canonical" href="https://gz.dev">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='68' font-family='Arial' font-weight='900' font-size='52' fill='%23ffffff' text-anchor='middle'%3EGZ%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='68' font-family='Arial' font-weight='900' font-size='52' fill='%23ffffff' text-anchor='middle'%3EGZ%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>GZ — Creamos experiencias digitales</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GZ",
+    "description": "Desarrollo Web, Scripts, Branding y Soluciones Digitales Premium",
+    "url": "https://gz.dev",
+    "slogan": "Desarrollo • Diseño • Innovación",
+    "foundingDate": "2024",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor cursor--small"></div>
+  <div class="cursor cursor--big"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="GZ inicio">
+        <span class="navbar__logo-text">GZ</span>
+      </a>
+      <ul class="navbar__links" id="navbarLinks">
+        <li><a href="#hero" class="navbar__link active">Inicio</a></li>
+        <li><a href="#servicios" class="navbar__link">Servicios</a></li>
+        <li><a href="#proyectos" class="navbar__link">Proyectos</a></li>
+        <li><a href="#resenas" class="navbar__link">Reseñas</a></li>
+        <li><a href="#faq" class="navbar__link">FAQ</a></li>
+        <li><a href="#contacto" class="navbar__link">Contacto</a></li>
+      </ul>
+      <button class="navbar__toggle" id="navbarToggle" aria-label="Menú" aria-expanded="false">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <div class="hero__logo-glow">
+        <span class="hero__logo-large">GZ</span>
+      </div>
+      <h1 class="hero__title">Creamos experiencias digitales.</h1>
+      <p class="hero__subtitle">Desarrollo Web, Scripts, Branding y Soluciones Personalizadas.</p>
+      <div class="hero__buttons">
+        <a href="#servicios" class="btn btn--primary magnetic-btn">
+          <span>Ver Servicios</span>
+        </a>
+        <a href="#contacto" class="btn btn--outline magnetic-btn">
+          <span>Contactar</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span class="hero__scroll-text">Desliza</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="section servicios" id="servicios">
+    <div class="section__header reveal">
+      <span class="section__tag">Servicios</span>
+      <h2 class="section__title">Lo que hacemos</h2>
+      <p class="section__desc">Cada línea de código, cada píxel y cada interacción está diseñada para superar expectativas.</p>
+    </div>
+    <div class="servicios__grid">
+      <article class="servicio-card reveal" data-delay="0">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Desarrollo Web</h3>
+        <p class="servicio-card__desc">Sitios web y aplicaciones con rendimiento, estética y experiencia de usuario impecables.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="100">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3 class="servicio-card__title">FiveM Scripts</h3>
+        <p class="servicio-card__desc">Scripts personalizados para servidores FiveM con alto rendimiento y seguridad.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="200">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Discord Bots</h3>
+        <p class="servicio-card__desc">Bots inteligentes, rápidos y completamente personalizados para tu comunidad.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="300">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" y1="8" x2="12" y2="8"/><line x1="3.95" y1="6.06" x2="8.54" y2="14"/><line x1="10.88" y1="21.94" x2="15.46" y2="14"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Diseño Gráfico</h3>
+        <p class="servicio-card__desc">Identidades visuales que comunican, impactan y quedan grabadas en la memoria.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="400">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Branding</h3>
+        <p class="servicio-card__desc">Construimos marcas con propósito, desde la estrategia hasta cada punto de contacto.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="500">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Logos</h3>
+        <p class="servicio-card__desc">Logotipos únicos que capturan la esencia de tu marca con elegancia y precisión.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="600">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Tiendas Online</h3>
+        <p class="servicio-card__desc">E-commerce optimizados para conversión, velocidad y una experiencia de compra premium.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="700">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Automatizaciones</h3>
+        <p class="servicio-card__desc">Procesos inteligentes que ahorran tiempo, reducen errores y escalan tu negocio.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="800">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+        </div>
+        <h3 class="servicio-card__title">UI/UX</h3>
+        <p class="servicio-card__desc">Interfaces intuitivas y atractivas que hacen que tus usuarios vuelvan una y otra vez.</p>
+      </article>
+      <article class="servicio-card reveal" data-delay="900">
+        <div class="servicio-card__icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3 class="servicio-card__title">Landing Pages</h3>
+        <p class="servicio-card__desc">Páginas diseñadas para convertir visitantes en clientes con impacto inmediato.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section class="section proyectos" id="proyectos">
+    <div class="section__header reveal">
+      <span class="section__tag">Portfolio</span>
+      <h2 class="section__title">Proyectos recientes</h2>
+      <p class="section__desc">Cada proyecto es único. Estos son algunos de los trabajos que hemos realizado.</p>
+    </div>
+    <div class="proyectos__grid">
+      <article class="proyecto-card reveal" data-delay="0">
+        <div class="proyecto-card__image" style="--gradient: linear-gradient(135deg, #0a0a23, #1a1a3e);">
+          <div class="proyecto-card__placeholder">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>
+          </div>
+          <div class="proyecto-card__overlay">
+            <a href="https://nwa-roleplay.nwastaff.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn--small magnetic-btn">Visitar web</a>
+          </div>
+        </div>
+        <div class="proyecto-card__body">
+          <span class="proyecto-card__category">FiveM — Landing Page</span>
+          <h3 class="proyecto-card__title">NWA Roleplay</h3>
+          <p class="proyecto-card__desc">Landing page premium para servidor FiveM con diseño moderno, secciones de sistemas, call-to-action y enlace directo a Discord.</p>
+        </div>
+      </article>
+      <article class="proyecto-card reveal" data-delay="100" style="cursor: default;">
+        <div class="proyecto-card__image" style="--gradient: linear-gradient(135deg, #111, #1a1a1a);">
+          <div class="proyecto-card__placeholder">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+        </div>
+        <div class="proyecto-card__body">
+          <span class="proyecto-card__category">¿Buscas más?</span>
+          <h3 class="proyecto-card__title">Portfolio completo</h3>
+          <p class="proyecto-card__desc">Consultá por nuestro portfolio completo y te mostramos más proyectos personalizados según lo que necesites.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Estadísticas -->
+  <section class="section estadisticas" id="estadisticas">
+    <div class="estadisticas__grid">
+      <div class="estadistica reveal">
+        <span class="estadistica__numero" data-target="10">0</span>
+        <span class="estadistica__label">Clientes</span>
+      </div>
+      <div class="estadistica reveal" data-delay="100">
+        <span class="estadistica__numero">56</span>
+        <span class="estadistica__label">Proyectos</span>
+      </div>
+      <div class="estadistica reveal" data-delay="200">
+        <span class="estadistica__numero">5</span>
+        <span class="estadistica__star">★</span>
+        <span class="estadistica__label">Calificación</span>
+      </div>
+      <div class="estadistica reveal" data-delay="300">
+        <span class="estadistica__numero" data-target="100">0</span>
+        <span class="estadistica__label">Satisfacción</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reseñas -->
+  <section class="section resenas" id="resenas">
+    <div class="section__header reveal">
+      <span class="section__tag">Reseñas</span>
+      <h2 class="section__title">Lo que dicen nuestros clientes</h2>
+      <p class="section__desc">La satisfacción de nuestros clientes es nuestra mejor carta de presentación.</p>
+    </div>
+    <div class="resenas__slider" id="resenasSlider">
+      <div class="resenas__track" id="resenasTrack">
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★★</div>
+          <p class="resena-card__text">"La verdad es que me dejaron impresionado. Les pedí una página para mi emprendimiento y quedó espectacular mucho mejor de lo que imaginaba. Súper recomendados."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #667eea, #764ba2);">CM</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Carlos Mendoza</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★☆</div>
+          <p class="resena-card__text">"Contraté a GZ para hacer la tienda online de mi marca de ropa y quedó hermosa. Vendo mucho más que antes eso si al principio tuve unos detalles con los pagos pero lo solucionaron rápido."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #f093fb, #f5576c);">AL</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Andrea López</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★★</div>
+          <p class="resena-card__text">"Necesitaba un bot para el Discord de mi comunidad y quedó perfecto. Tiene de todo moderación tickets economía. Mis amigos alucinaron cuando lo vieron funcionando."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #4facfe, #00f2fe);">DR</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Diego Rivera</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★☆</div>
+          <p class="resena-card__text">"Me hicieron el branding completo para mi marca y quedé enamorada. El logo los colores todo. Mis clientes dicen que se ve súper profesional. Volvería a contratarlos sin dudarlo."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #a18cd1, #fbc2eb);">SG</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Sofía Guzmán</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★★</div>
+          <p class="resena-card__text">"Los scripts de FiveM que me hicieron son una locura. Mi servidor nunca había ido tan fluido y la gente no para de preguntarme dónde los compré. 10/10."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #ffecd2, #fcb69f);">MP</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Mateo Pérez</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★☆</div>
+          <p class="resena-card__text">"Necesitaba una landing page para mi negocio y en pocos días ya la tenía lista. Quedó mejor de lo que esperaba y ya empecé a recibir consultas. Muy recomendados."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #89f7fe, #66a6ff);">VH</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Valentina Herrera</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★☆☆</div>
+          <p class="resena-card__text">"Les pedí unas automatizaciones para mi trabajo y la verdad me ahorran tiempo pero al principio costó que funcionaran bien. Tuvimos que hacer varios ajustes. Ahora andan bien igual podrían mejorar la comunicación."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #fddb92, #d1fdff);">RJ</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Ricardo Jiménez</span>
+            </div>
+          </div>
+        </article>
+        <article class="resena-card">
+          <div class="resena-card__stars">★★★★★</div>
+          <p class="resena-card__text">"Me hicieron un logo para mi emprendimiento y fue la mejor decisión. Todo el mundo me dice que se ve increíble y se nota que le pusieron dedicación. Sin duda volveré a contratarlos."</p>
+          <div class="resena-card__author">
+            <div class="resena-card__avatar" style="--avatar-bg: linear-gradient(135deg, #a8edea, #fed6e3);">CF</div>
+            <div class="resena-card__info">
+              <span class="resena-card__name">Camila Flores</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="resenas__controls">
+        <button class="resenas__dot active" data-index="0" aria-label="Reseña 1"></button>
+        <button class="resenas__dot" data-index="1" aria-label="Reseña 2"></button>
+        <button class="resenas__dot" data-index="2" aria-label="Reseña 3"></button>
+        <button class="resenas__dot" data-index="3" aria-label="Reseña 4"></button>
+        <button class="resenas__dot" data-index="4" aria-label="Reseña 5"></button>
+        <button class="resenas__dot" data-index="5" aria-label="Reseña 6"></button>
+        <button class="resenas__dot" data-index="6" aria-label="Reseña 7"></button>
+        <button class="resenas__dot" data-index="7" aria-label="Reseña 8"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="section__header reveal">
+      <span class="section__tag">FAQ</span>
+      <h2 class="section__title">Preguntas frecuentes</h2>
+      <p class="section__desc">Todo lo que necesitas saber antes de empezar a trabajar con nosotros.</p>
+    </div>
+    <div class="faq__list">
+      <details class="faq-item reveal">
+        <summary class="faq-item__question">
+          <span>¿Cuánto tiempo toma desarrollar un sitio web?</span>
+          <span class="faq-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-item__answer">
+          <p>Dependiendo de la complejidad del proyecto, un sitio web puede tomar desde 2 semanas para landing pages hasta 8 semanas para proyectos más complejos como plataformas completas o tiendas online. Durante la primera consulta te daremos un estimado preciso.</p>
+        </div>
+      </details>
+      <details class="faq-item reveal" data-delay="100">
+        <summary class="faq-item__question">
+          <span>¿Ofrecen soporte después de entregar el proyecto?</span>
+          <span class="faq-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-item__answer">
+          <p>Sí, todos nuestros proyectos incluyen un período de soporte y garantía. Además ofrecemos planes de mantenimiento mensual para asegurar que tu sitio o sistema esté siempre actualizado, seguro y funcionando al máximo rendimiento.</p>
+        </div>
+      </details>
+      <details class="faq-item reveal" data-delay="200">
+        <summary class="faq-item__question">
+          <span>¿Qué tecnologías utilizan para desarrollar?</span>
+          <span class="faq-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-item__answer">
+          <p>Trabajamos con tecnologías modernas y probadas. Para web usamos HTML, CSS, JavaScript, y frameworks como React o Vue cuando el proyecto lo requiere. Para scripts y automatizaciones usamos Node.js, Python y Lua. Siempre elegimos la tecnología más adecuada para cada proyecto.</p>
+        </div>
+      </details>
+      <details class="faq-item reveal" data-delay="300">
+        <summary class="faq-item__question">
+          <span>¿Cómo es el proceso de trabajo?</span>
+          <span class="faq-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-item__answer">
+          <p>Nuestro proceso consta de 5 fases: 1) Consulta y brief, 2) Propuesta y planificación, 3) Diseño y prototipado, 4) Desarrollo e iteraciones, 5) Entrega y soporte. Te mantenemos informado en cada etapa con actualizaciones constantes.</p>
+        </div>
+      </details>
+      <details class="faq-item reveal" data-delay="400">
+        <summary class="faq-item__question">
+          <span>¿Trabajan con presupuestos y startups?</span>
+          <span class="faq-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-item__answer">
+          <p>Absolutamente. Entendemos que cada proyecto tiene un presupuesto diferente. Ofrecemos planes flexibles y podemos escalar soluciones según tus necesidades actuales. Contáctanos y encontraremos la mejor opción para ti.</p>
+        </div>
+      </details>
+      <details class="faq-item reveal" data-delay="500">
+        <summary class="faq-item__question">
+          <span>¿Realizan diseños personalizados o usan plantillas?</span>
+          <span class="faq-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-item__answer">
+          <p>Cada proyecto que realizamos es 100% personalizado. No usamos plantillas ni temas prefabricados. Cada diseño nace de un proceso creativo único, adaptado a la identidad y objetivos de tu marca. Tu proyecto será tan único como tu negocio.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta" id="contacto">
+    <div class="cta__content reveal">
+      <h2 class="cta__title">¿Listo para llevar tu proyecto al siguiente nivel?</h2>
+      <p class="cta__desc">Cuéntanos sobre tu idea y juntos la convertiremos en realidad.</p>
+      <div class="cta__buttons">
+        <a href="https://wa.me/542932445794" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large magnetic-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>+54 2932-445794</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__bg"></div>
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="footer__logo">GZ</a>
+        <p class="footer__slogan">Desarrollo · Diseño · Innovación</p>
+        <p class="footer__desc">Transformamos ideas en productos digitales de élite. Cada proyecto es una obra maestra en construcción.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/gz.webdev/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Navegación</h4>
+          <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Desarrollo Web</a></li>
+            <li><a href="#servicios">FiveM Scripts</a></li>
+            <li><a href="#servicios">Discord Bots</a></li>
+            <li><a href="#servicios">Branding</a></li>
+            <li><a href="#servicios">UI/UX</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/542932445794" target="_blank" rel="noopener noreferrer">+54 2932-445794</a></li>
+            <li><a href="mailto:contacto@gz.dev">contacto@gz.dev</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2024 GZ. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script defer src="main.js"></script>
+</body>
+</html>
